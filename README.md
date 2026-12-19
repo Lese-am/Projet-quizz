@@ -19,4 +19,4 @@ Projet du TP CN3 « Utiliser GitHub pour gérer et suivre un projet informatique
 Python 3, Git, GitHub, Visual Studio Code
 
 ## Lancer le projet
-    python main.py
+        python src/main.py
