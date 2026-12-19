@@ -1,20 +1,30 @@
-# Quiz des capitales
+capitales = {
+    "France": "Paris",
+    "Italie": "Rome",
+    "Espagne": "Madrid",
+    "Allemagne": "Berlin",
+    "Japon": "Tokyo",
+    "Royaume-Uni": "Londres",
+    "Portugal": "Lisbonne",
+    "Russie": "Moscou",
+}
 
-## Contexte
-Projet du TP CN3 « Utiliser GitHub pour gérer et suivre un projet informatique », EPF, 2026.
+print("=== Quiz des capitales ===")
 
-## Objectifs
-- Pratiquer Git et GitHub (commits, push, historique)
-- Créer un petit quiz en Python
+score = 0
+for pays, capitale in capitales.items():
+    reponse = input("Quelle est la capitale de " + pays + " ? ")
+    if reponse.strip().lower() == capitale.lower():
+        print("Bravo !")
+        score += 1
+    else:
+        print("Faux, la réponse était", capitale)
 
-## Fonctionnalités réalisées
-- Quiz de 8 questions sur les capitales
-- Réponse acceptée sans tenir compte des majuscules
-- Calcul du score
-- Message final selon le résultat
+print("Score final :", score, "/", len(capitales))
 
-## Technologies utilisées
-Python 3, Git, GitHub, Visual Studio Code
-
-## Lancer le projet
-    python main.py
+if score == len(capitales):
+    print("Parfait !")
+elif score >= len(capitales) / 2:
+    print("Pas mal !")
+else:
+    print("Il faut réviser !")
