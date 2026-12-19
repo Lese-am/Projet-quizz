@@ -1,3 +1,3 @@
 cd Documents
-git clone 
-cd projet-calculatrice
+git clone https://github.com/Lese-am/Projet-quizz.git
+cd projet-quizz
